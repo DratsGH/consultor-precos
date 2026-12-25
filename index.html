@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://*.firebaseio.com https://*.firebasedatabase.app; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Consultor de Preços</title>
+<meta name="theme-color" content="#015C91">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Preços">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <button id="voltar" class="icone" aria-label="Voltar" hidden>←</button>
+  <h1 id="titulo" tabindex="-1">Preços</h1>
+  <button id="ajustes" class="icone" aria-label="Ajustes">⚙</button>
+</header>
+<p id="situacao" role="status" hidden></p>
+<main id="tela"></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<dialog id="dialogo"></dialog>
+<noscript>Este aplicativo precisa de JavaScript.</noscript>
+</body>
+</html>
